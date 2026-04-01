@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Dashboard de Tarefas</h1>
+
+  <div class="input-area">
+    <input type="text" id="taskInput" placeholder="Digite uma tarefa">
+    <button onclick="addTask()">Adicionar</button>
+  </div>
+
+  <ul id="list"></ul>
+
+  <div class="stats">
+    <p>Total: <span id="total"></span></p>
+    <p>Concluídas: <span id="done"></span></p>
+    <p>Pendentes: <span id="pending"></span></p>
+  </div>
+
+  <canvas id="chart"></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
